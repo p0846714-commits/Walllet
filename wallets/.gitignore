@@ -1,0 +1,17 @@
+# Fichiers temporaires / caches PHP
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Composer
+vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
